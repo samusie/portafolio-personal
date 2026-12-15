@@ -1,0 +1,186 @@
+/* Reset del Box Model */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Colores generales */
+
+body {
+    background-color: #181818;  
+    color: #F2F2F2;
+}
+
+.titulo-principal {
+    color: #C62828; 
+    font-size: 36px;
+    font-weight: 700; 
+}
+
+/* Tipografía */
+
+body {
+    font-family: 'Roboto', sans-serif;  
+}
+
+.titulo-secundario {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.texto {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* Secciones */
+
+.seccion {
+    background-color: #262626;
+    padding: 20px;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Navegación */
+
+.menu {
+    background-color: #262626;
+    padding: 20px;
+}
+
+.enlace-menu {
+    color: #F2F2F2;
+    text-decoration: none;
+}
+
+/* Pie de página */
+
+.pie-pagina {
+    background-color: #262626;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Encabezado flexible */
+
+.encabezado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.lista-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Artículos */
+
+.articulo {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Lista de habilidades */
+
+.lista-habilidades {
+    padding-left: 20px;
+}
+
+/* Imágenes */
+
+figure img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+}
+
+/* CSS Grid - Inicio (Mobile-First) */
+.grid-inicio {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "presentacion"
+        "habilidades"
+        "experiencia"
+        "proyectos";
+    gap: 20px;
+} 
+
+/* Areas de la grilla de inicio */
+
+.area-presentacion {
+    grid-area: presentacion;
+}
+
+.area-habilidades {
+    grid-area: habilidades;
+}
+
+.area-experiencia {
+    grid-area: experiencia;
+}
+
+.area-proyectos {
+    grid-area: proyectos;
+}
+
+/* CSS Grid - Sobre mí (Mobile-First) */
+
+.grid-sobre-mi {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "perfil"
+        "formacion"
+        "experiencia";  
+    gap: 20px;
+}
+
+/* Areas de la grilla sobre mí */
+
+.area-perfil {
+    grid-area: perfil;
+}
+
+.area-formacion {
+    grid-area: formacion;
+}
+
+/* Diseño de escritorio */
+
+@media (min-width: 1024px) {
+    .grid-inicio {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "presentacion presentacion"
+            "habilidades experiencia"
+            "proyectos proyectos";
+    }
+
+    .encabezado {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .grid-sobre-mi {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "perfil perfil"
+            "formacion experiencia";
+    }
+}      
