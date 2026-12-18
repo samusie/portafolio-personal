@@ -183,4 +183,150 @@ figure img {
             "perfil perfil"
             "formacion experiencia";
     }
-}      
+}
+
+/* Galería de proyectos */
+
+.galeria-proyectos {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.galeria-proyectos h2 {
+    margin-bottom: 25px;
+}
+
+.galeria-proyectos .carousel {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.galeria-proyectos .carousel-item img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.galeria-proyectos .carousel-control-prev,
+.galeria-proyectos .carousel-control-next {
+    transition: background-color 0.3s ease;
+}
+
+.galeria-proyectos .carousel-control-prev:hover,
+.galeria-proyectos .carousel-control-next:hover {
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+@media (min-width: 768px) {
+    .galeria-proyectos .carousel-item img {
+        height: 450px;
+    }
+}
+
+/* Tarjetas de proyectos con Bootstrap */
+
+.tarjeta-proyecto {
+    max-width: 700px;
+    margin: 30px auto;
+    background-color: #1e1e1e;
+    color: #ffffff;
+    border: 1px solid #444444;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-proyecto .card-img-top {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.tarjeta-proyecto .card-body {
+    padding: 25px;
+}
+
+.tarjeta-proyecto .card-title {
+    margin-bottom: 15px;
+}
+
+.tarjeta-proyecto .btn-primary {
+    background-color: #444444;
+    border-color: #444444;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.tarjeta-proyecto .btn-primary:hover {
+    background-color: #666666;
+    border-color: #666666;
+    transform: translateY(-2px);
+}
+
+.tarjeta-proyecto .btn-primary:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+}
+
+.tarjeta-proyecto .btn-primary:active {
+    background-color: #333333;
+    border-color: #333333;
+    transform: translateY(0);
+}
+
+.tarjeta-proyecto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Estados interactivos de la navbar Bootstrap */
+
+ 
+/* Estados interactivos de la navbar Bootstrap */
+
+.navbar .nav-link {
+    color: #ffffff;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #aaaaaa;
+    transform: translateY(-2px);
+}
+
+.navbar .nav-link:focus {
+    color: #ffffff;
+    outline: 2px solid #aaaaaa;
+    outline-offset: 3px;
+}
+
+.navbar .nav-link:active {
+    color: #777777;
+    transform: translateY(0);
+}
+
+.navbar .navbar-brand {
+    color: #ffffff;
+    transition: color 0.3s ease;
+}
+
+.navbar .navbar-brand:hover {
+    color: #aaaaaa;
+}
+
+.navbar .navbar-toggler {
+    transition: background-color 0.3s ease;
+}
+
+.navbar .navbar-toggler:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.navbar .navbar-toggler:focus {
+    box-shadow: 0 0 0 2px #aaaaaa;
+}
+
+.navbar .navbar-toggler:active {
+    background-color: rgba(255, 255, 255, 0.25);
+}
