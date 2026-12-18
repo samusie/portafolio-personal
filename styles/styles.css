@@ -46,18 +46,6 @@ body {
     gap: 20px;
 }
 
-/* Navegación */
-
-.menu {
-    background-color: #262626;
-    padding: 20px;
-}
-
-.enlace-menu {
-    color: #F2F2F2;
-    text-decoration: none;
-}
-
 /* Pie de página */
 
 .pie-pagina {
@@ -74,15 +62,6 @@ body {
     align-items: center;
     gap: 20px;
     padding: 20px;
-}
-
-.lista-menu {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    list-style: none;
-    flex-wrap: wrap;
-    justify-content: center;
 }
 
 /* Artículos */
@@ -230,9 +209,9 @@ figure img {
 .tarjeta-proyecto {
     max-width: 700px;
     margin: 30px auto;
-    background-color: #1e1e1e;
+    background-color: #262626;
     color: #ffffff;
-    border: 1px solid #444444;
+    border: 1px solid #C62828;
     border-radius: 12px;
     overflow: hidden;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -253,14 +232,14 @@ figure img {
 }
 
 .tarjeta-proyecto .btn-primary {
-    background-color: #444444;
-    border-color: #444444;
+    background-color: #C62828;
+    border-color: #C62828;
     transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
 .tarjeta-proyecto .btn-primary:hover {
-    background-color: #666666;
-    border-color: #666666;
+    background-color: #A51F1F;
+    border-color: #A51F1F;
     transform: translateY(-2px);
 }
 
@@ -270,8 +249,8 @@ figure img {
 }
 
 .tarjeta-proyecto .btn-primary:active {
-    background-color: #333333;
-    border-color: #333333;
+    background-color: #8E1B1B;
+    border-color: #8E1B1B;
     transform: translateY(0);
 }
 
@@ -280,9 +259,6 @@ figure img {
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
 }
 
-/* Estados interactivos de la navbar Bootstrap */
-
- 
 /* Estados interactivos de la navbar Bootstrap */
 
 .navbar .nav-link {
@@ -329,4 +305,24 @@ figure img {
 
 .navbar .navbar-toggler:active {
     background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Estados interactivos del enlace de contacto */
+
+.enlace-contacto {
+    color: #C62828;
+    transition: color 0.3s ease;
+}
+
+.enlace-contacto:hover {
+    color: #ffffff;
+}
+
+.enlace-contacto:focus {
+    outline: 2px solid #C62828;
+    outline-offset: 3px;
+}
+
+.enlace-contacto:active {
+    color: #aaaaaa;
 }

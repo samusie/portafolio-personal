@@ -12,7 +12,7 @@ El proyecto comenzó como un sitio web informativo sobre bandas de rock, utiliza
 
 Posteriormente, decidí transformar el sitio en un portafolio personal para aplicar los conocimientos adquiridos a un proyecto relacionado con mi perfil profesional.
 
-El nuevo enfoque conserva los conceptos trabajados anteriormente e incorpora los requisitos de la cuarta entrega.
+El nuevo enfoque conserva los conceptos trabajados anteriormente e incorpora progresivamente CSS Grid, diseño responsivo, componentes de Bootstrap 5.3 y estados interactivos mediante CSS.
 
 ## Tecnologías utilizadas
 
@@ -22,6 +22,7 @@ El nuevo enfoque conserva los conceptos trabajados anteriormente e incorpora los
 - CSS Grid
 - Media Queries
 - Diseño Mobile-First
+- Bootstrap 5.3
 
 ## Estructura del proyecto
 
@@ -44,6 +45,8 @@ Los estilos se encuentran en `styles/styles.css` y las imágenes en la carpeta `
 **Entrega 3 — Flexbox y Box Model:** organización flexible de elementos, márgenes, rellenos y espaciados.
 
 **Entrega 4 — CSS Grid y Responsividad:** implementación de grillas con áreas semánticas y adaptación Mobile-First mediante una Media Query de 1024px.
+
+**Entrega 5 — Bootstrap y estados interactivos:** integración de Bootstrap 5.3 mediante CDN, implementación de una barra de navegación responsiva con menú hamburguesa, incorporación de un Carousel en la página de inicio y una Card en la página de proyectos. Personalización de componentes mediante CSS y aplicación de estados `:hover`, `:focus` y `:active` con transiciones suaves.
 
 ## Autor
 
